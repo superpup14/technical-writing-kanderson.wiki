@@ -1,5 +1,9 @@
+# Table of Contents
+1. [My Title](#Title-of-My-Document)
+2. [My Subtitle](#Subtitle)
+
 # Title of My Document
-## Sub-title
+## Subtitle
 Here is my documentation!
 
 | Column 1 | Column 2 | Column 3|
